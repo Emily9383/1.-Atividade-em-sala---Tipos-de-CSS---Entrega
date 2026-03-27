@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula CSS - 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .card { 
+            width: 500px;
+            height: fit-content; 
+            background-color: aliceblue; 
+            border-radius: 25px; 
+            margin: 20px;
+            padding: 15px;
+            display: flex; /* Coloca a imagem ao lado do texto */
+            align-items: center;
+            font-family: monospace;
+        }
+
+        /* Variações de cores de borda */
+        .borda-azul { border: solid 8px rgb(0, 208, 255); }
+        
+
+        .foto-perfil {
+            width: 100px; 
+            height: 100px; 
+            margin-right: 20px;
+        }
+        
+        
+
+        h1 { font-size: 25px; margin: 0; }
+        p { font-size: 15px; margin-top: 5px; }
+</style>
+<body>
+
+    <div class="card borda-azul"> 
+        <img class="foto-perfil" src="https://cdn-icons-png.flaticon.com/512/706/706830.png" alt="Foto de Kevin">
+
+        <div class="conteudo-texto">
+            <h1>
+                Meu nome é: <span class="main-color">Kevin</span>
+            </h1>
+
+            <p>
+                Mensagem: <i class="main-color">O que tiver que ser, será.</i>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>
